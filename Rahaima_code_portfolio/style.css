@@ -1,0 +1,290 @@
+
+/*
+Portfolio Site CSS
+Name: Rahaima Khan
+Date: December 13, 2026
+Course: Code I
+
+Description:
+CSS for my creative coding portfolio.
+*/
+
+/* General styling */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffe0e9;
+    color: #42212c;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Navigation */
+
+nav {
+    background-color: #8a2846;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+nav button {
+    background-color: #b9375e;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+nav button:hover {
+    background-color: #ff7aa2;
+    color: #42212c;
+}
+
+nav button.active {
+    background-color: #ff7aa2;
+    color: #42212c;
+}
+
+/* Page content */
+
+.page {
+    display: none;
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px;
+}
+
+.page.active {
+    display: block;
+}
+
+/* Headings */
+
+h1 {
+    color: #8a2846;
+    font-size: 38px;
+}
+
+h2 {
+    color: #8a2846;
+    font-size: 26px;
+}
+
+h3 {
+    font-size: 18px;
+}
+
+/* Homepage */
+
+#home {
+    text-align: center;
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+/* Project sections */
+
+.project {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 35px;
+    border: 1px solid #b9375e;
+    border-radius: 10px;
+}
+
+.project h2 {
+    border-bottom: 2px solid #ffe0e9;
+    padding-bottom: 10px;
+}
+
+/* Project screenshots */
+
+.project img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto;
+    border: 1px solid #ffe0e9;
+    border-radius: 5px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #8a2846;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+
+    .page {
+        padding: 20px;
+    }
+
+    .project {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    nav button {
+        padding: 10px 15px;
+    }
+}
+
+/* Creative homepage */
+
+.subtitle {
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.hero-title {
+    font-size: 90px;
+    line-height: 1;
+    letter-spacing: -4px;
+    margin: 30px 0;
+}
+
+.hero-title span {
+    color: #b9375e;
+}
+
+.intro {
+    max-width: 500px;
+    margin: 25px auto;
+    font-size: 18px;
+}
+
+/* Interactive shapes */
+
+.shapes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin: 45px 0 25px;
+}
+
+.shape {
+    width: 70px;
+    height: 70px;
+    border: none;
+    cursor: pointer;
+    background-color: #b9375e;
+    transition: transform 0.3s;
+    animation: float 3s infinite alternate;
+}
+
+.shape:hover {
+    transform: scale(1.15);
+    animation: none;
+}
+
+.circle {
+    border-radius: 50%;
+    background-color: #8a2846;
+}
+
+.square {
+    background-color: #ff7aa2;
+}
+
+.triangle {
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+    background-color: #b9375e;
+}
+
+.diamond {
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+    background-color: #8a2846;
+}
+
+/* Shape animation */
+
+@keyframes float {
+    from {
+        translate: 0 0;
+    }
+
+    to {
+        translate: 0 -10px;
+    }
+}
+
+.instruction {
+    font-size: 13px;
+    font-style: italic;
+}
+
+/* Explore button */
+
+#explore-btn {
+    background-color: #8a2846;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 20px;
+}
+
+#explore-btn:hover {
+    background-color: #b9375e;
+}
+
+/* Project statistics */
+
+.skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 50px;
+    margin: 50px 0;
+    border-top: 1px solid #b9375e;
+    border-bottom: 1px solid #b9375e;
+    padding: 20px;
+}
+
+.skills h2 {
+    font-size: 40px;
+    margin: 0;
+}
+
+.skills p {
+    font-size: 14px;
+}
+
+/* Mobile homepage */
+
+@media (max-width: 600px) {
+    .hero-title {
+        font-size: 55px;
+        letter-spacing: -2px;
+    }
+
+    .shape {
+        width: 45px;
+        height: 45px;
+    }
+
+    .shapes {
+        gap: 15px;
+    }
+
+    .skills {
+        gap: 20px;
+    }
+}
